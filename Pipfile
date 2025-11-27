@@ -9,7 +9,7 @@ skia-pathops = "==0.8.*"
 glyphspkg = "==0.1.*"
 brotli = "==1.0.*"
 psautohint = "==2.4.*"
-fontmake = "==3.9.*"
+fontmake = "==3.11.1"
 fontbakery = "==0.10.*"
 gftools = ">=0.9.57"
 
